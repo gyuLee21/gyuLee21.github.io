@@ -50,7 +50,7 @@ I'm an undergraduate student in **Military Digital Convergence** at **Ajou Unive
 **Conference Presentations**
 
 - **[C2] Autonomous Air Combat Policy Learning with GPU-Parallel Flight Simulation and Active League Self-Play**  
-  **Gyuyeon Lee**†, T. Lee†, J. Shin† (†equal contribution) · *Future Aerospace Conference* (co-organized by R.O.K. Air Force Academy & KAIST), Cheongju, 2026. (Oral)
+  **Gyuyeon Lee**†, Taemin Lee†, Junhwa Shin† (†equal contribution) · *Future Aerospace Conference* (co-organized by R.O.K. Air Force Academy & KAIST), Cheongju, 2026. (Oral)
 
 - **[C1] Analysis and Control of Aircraft Rotational Dynamics Based on Koopman Operator**  
   **Gyuyeon Lee**, Jongho Park*, Jaesung Lim · *KIMST Annual Conference*, Jeju, 2024. (Poster)
