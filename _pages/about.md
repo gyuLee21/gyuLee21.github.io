@@ -61,7 +61,7 @@ I'm an undergraduate student in **Military Digital Convergence** at **Ajou Unive
 - *2026.09*, **1st Place, Grand Prize** (Minister of Science and ICT Award), 2026 AI Pilot Top Gun Challenge, hosted by Korea Aerospace University (290 teams)
 - *2026.07*, **1st Place, Grand Prize** (Air Force Chief of Staff Award), AI Competition, 8th R.O.K. Air Force Hackathon
 - *2025*, **Kim Hye-jeong Scholarship**, Korea Meteorological Administration
-- *2021 - 2025*, **R.O.K. Air Force Defense IT Scholarship** (full tuition, 4 years)
+- *2021 - 2024*, **R.O.K. Air Force Defense IT Scholarship** (full tuition, 4 years)
 - *2024*, **2nd Prize**, Internship Experience Essay Contest, Ajou University
 
 # 📖 Education
