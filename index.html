@@ -69,6 +69,8 @@
     .bio { max-width: 680px; margin-top: 40px; color: var(--body); }
     .bio p { margin: 0 0 16px; }
     .bio p:last-child { margin-bottom: 0; }
+    .bio a { color: inherit; border-bottom: 1px solid #c9ced3; }
+    .bio a:hover { color: var(--link); border-color: var(--link); opacity: 1; }
     .photo {
       display: block;
       width: 168px;
@@ -118,6 +120,8 @@
     .meta a { color: inherit; }
     .meta a:hover { color: var(--link); opacity: 1; }
     .status { margin: 0 0 14px; color: #7b848c; font-size: .84rem; font-weight: 500; }
+    .status a { color: inherit; }
+    .status a:hover { color: var(--link); opacity: 1; }
     .item ul { margin: 0; padding-left: 18px; color: var(--body); }
     .item li { margin-bottom: 6px; }
     .item li:last-child { margin-bottom: 0; }
@@ -211,7 +215,9 @@
           </p>
           <p>
             I work on <strong>learning-based modeling and control for aerial systems</strong>.
-            As an undergraduate researcher with Prof. Jongho Park, I studied Koopman operator methods
+            As an undergraduate researcher with
+            <a href="https://sites.google.com/view/parkjo05/aerospace-autonomous-systems-laboratory" target="_blank" rel="noopener noreferrer">Prof. Jongho Park</a>,
+            I studied Koopman operator methods
             for data-driven flight control. More recently, I have worked on
             <strong>GPU-parallel simulation and multi-agent reinforcement learning</strong>
             for autonomous air combat.
@@ -255,9 +261,9 @@
       </article>
 
       <article class="item">
-        <p class="meta">Ajou University</p>
+        <p class="meta"><a href="https://sites.google.com/view/parkjo05/aerospace-autonomous-systems-laboratory" target="_blank" rel="noopener noreferrer">Aerospace &amp; Autonomous Systems Laboratory</a></p>
         <h3>Data-Driven Flight Control using Koopman Operator Theory</h3>
-        <p class="status">Undergraduate Researcher · Prof. Jongho Park · 2024.03 – 2025.08</p>
+        <p class="status">Undergraduate Researcher · <a href="https://sites.google.com/view/parkjo05/aerospace-autonomous-systems-laboratory" target="_blank" rel="noopener noreferrer">Prof. Jongho Park</a> · 2024.03 – 2025.08</p>
         <ul>
           <li>Proposed a Koopman autoencoder that learns linear dynamics from quadrotor flight data, enabling linear MPC tracking without an analytical model.</li>
           <li>Reduced prediction error by 23–79% (position) and 88–92% (attitude) compared with standard EDMD, while running in real time at 100 Hz.</li>
@@ -322,6 +328,33 @@
 
     <section class="section" id="projects">
       <h2>Projects</h2>
+
+      <article class="item">
+        <p class="meta">8th R.O.K. Air Force Hackathon · AI Competition, 1st Place · Team project</p>
+        <h3>Drone-Based Airbase Battle Damage Assessment</h3>
+        <p class="status">2026.07</p>
+        <p class="desc">An end-to-end pipeline that registers drone images to an overhead map with ArUco markers and homography, detects runway hazards and facility damage with YOLO models, and sends structured damage reports to the mission server, with LLM-written summaries.</p>
+        <div class="tags">
+          <span>Computer Vision</span>
+          <span>Object Detection</span>
+          <span>YOLO</span>
+          <span>Drone</span>
+          <a href="https://github.com/gyuLee21/2026_ROKAF_AI_Hackathon-1st_Solution" target="_blank" rel="noopener noreferrer">Code</a>
+        </div>
+      </article>
+
+      <article class="item">
+        <p class="meta">2026 AI Pilot Top Gun Challenge · 1st Place · Team project</p>
+        <h3>AI Pilot for 1-vs-1 F-16 Air Combat</h3>
+        <p class="status">2026.07 – 2026.09</p>
+        <p class="desc">CUDA re-implementation of the JSBSim F-16 flight dynamics, PPO training with league self-play and exploiters, and a CPU inference executable submitted to the competition server.</p>
+        <div class="tags">
+          <span>Reinforcement Learning</span>
+          <span>CUDA</span>
+          <span>PyTorch</span>
+          <a href="https://github.com/gyuLee21/2026_AI_Pilot_Challenge-1st_Solution" target="_blank" rel="noopener noreferrer">Code</a>
+        </div>
+      </article>
 
       <article class="item">
         <h3>Drone Controller Design from Scratch</h3>
